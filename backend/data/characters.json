@@ -1,0 +1,43 @@
+[
+  {
+    "id": "ca390cb7-a25a-4fc1-a7a8-859df651e69c",
+    "name": "Ramesh",
+    "gender": "male",
+    "ageGroup": "adult",
+    "role": "Hero",
+    "voiceType": "deep_male",
+    "locked": false,
+    "createdAt": "2026-01-19T15:40:31.422893",
+    "referenceImageUrl": "/media/characters/ca390cb7-a25a-4fc1-a7a8-859df651e69c.jpg"
+  },
+  {
+    "id": "char_1",
+    "name": "Character char_1",
+    "gender": "male",
+    "ageGroup": "adult",
+    "role": "Character",
+    "voiceType": "neutral",
+    "locked": false,
+    "referenceImageUrl": "http://localhost:8000/media/characters/char_1.jpg"
+  },
+  {
+    "id": "char_2",
+    "name": "Character char_2",
+    "gender": "male",
+    "ageGroup": "adult",
+    "role": "Character",
+    "voiceType": "neutral",
+    "locked": false,
+    "referenceImageUrl": "http://localhost:8000/media/characters/char_2.jpg"
+  },
+  {
+    "id": "char_3",
+    "name": "Character char_3",
+    "gender": "male",
+    "ageGroup": "adult",
+    "role": "Character",
+    "voiceType": "neutral",
+    "locked": false,
+    "referenceImageUrl": "http://localhost:8000/media/characters/char_3.jpg"
+  }
+]
